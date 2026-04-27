@@ -15,5 +15,5 @@ A simple and responsive Weather App built with **React.js** that allows users to
 ##  Tech Stack
 
 - React.js
-- CSS / 
+- CSS / Material UI
 - OpenWeather API 
